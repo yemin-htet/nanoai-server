@@ -1,5 +1,12 @@
 # NanoAI Server
 
+![Python](https://img.shields.io/badge/Python-3.13-3776AB?logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-0.139-009688?logo=fastapi&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-Nano%20Banana%202-8E75B2?logo=googlegemini&logoColor=white)
+![Unity](https://img.shields.io/badge/Client-Unity-000000?logo=unity&logoColor=white)
+![License](https://img.shields.io/badge/License-MIT-green)
+![Status](https://img.shields.io/badge/Status-In%20Development-orange)
+
 A FastAPI backend that uses Google's Gemini image model (Nano Banana 2, `gemini-3.1-flash-image`) to generate an aged portrait (65–70 years old) from a user's photo, showing the long-term impact of oral health habits.
 
 Given a photo of a person, the server produces one of two versions:
